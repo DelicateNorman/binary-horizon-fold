@@ -1,0 +1,23 @@
+Static lapse derivatives and Ricci components checked.
+Euler, inclination and Green identities checked.
+Inner profile, mass derivative and polynomial reduction checked.
+Independent unintegrated coefficient quadrature agrees with -1/4 to < 1e-65.
+Exact mass, loss and fold coordinates passed. 24 altered certificates rejected.
+L   x        y           b         equator error      change under tighter tolerance
+ 16 0.450000  -2.0752740  0.3270426    6.88e-15           6.70e-10
+ 16 0.707107  -1.9974239  0.3650928    4.65e-14           8.84e-10
+ 16 1.000000  -2.2418980  0.3811203    4.44e-15           7.08e-10
+ 16 1.500000  -2.7950812  0.3925284    2.66e-15           6.39e-10
+ 64 0.450000  -2.0863021  0.3770311    3.77e-15           1.78e-09
+ 64 0.707107  -1.9490989  0.3912115    2.44e-15           1.13e-09
+ 64 1.000000  -2.0962760  0.3977740    1.09e-14           1.39e-09
+ 64 1.500000  -2.5236427  0.4027307    3.32e-14           1.37e-09
+256 0.450000  -1.9343284  0.3960584    5.50e-14           3.04e-09
+256 0.707107  -1.7862340  0.4021443    8.33e-14           2.71e-09
+256 1.000000  -1.8983110  0.4051049    5.87e-12           2.75e-09
+256 1.500000  -2.2746584  0.4074118    4.39e-14           3.12e-09
+512 0.450000  -1.8608003  0.4009933    7.77e-15           3.92e-09
+512 0.707107  -1.7117788  0.4051049    1.15e-13           3.92e-09
+512 1.000000  -1.8152199  0.4071354    4.66e-14           4.29e-09
+512 1.500000  -2.1781095  0.4087324    1.30e-13           4.34e-09
+Inclination ODE agrees in 16 trials to < 1e-6 and rejects 32 mismatches.

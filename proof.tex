@@ -1,0 +1,328 @@
+\documentclass[11pt]{article}
+\usepackage{graphicx}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in,headheight=16pt]{geometry}
+\usepackage{amsmath,amsthm,newtxtext,newtxmath}
+\usepackage[scaled=.93]{helvet}
+\usepackage{xcolor,fancyhdr,microtype,booktabs}
+\definecolor{ink}{HTML}{16304A}\definecolor{green}{HTML}{00685E}
+\usepackage[colorlinks,urlcolor=green,linkcolor=green,citecolor=green,
+pdftitle={The first common horizon in two-puncture data},pdfauthor={Xinglang Zhang and Zhiqing Cui}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{green}GENERAL RELATIVITY \quad / \quad APPARENT HORIZONS}
+\fancyhead[R]{\sffamily\small\color{ink}Zhang and Cui \quad / \quad 26 December 2026}
+\fancyfoot[R]{\sffamily\color{green}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{.52em}\raggedbottom
+\newcommand{\page}[1]{\clearpage{\LARGE\bfseries\color{ink}#1\par}\medskip}
+\newcommand{\subt}[1]{\par\medskip{\large\bfseries\color{green}#1\par}}
+\newcommand{\R}{\mathbb R}\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\ee}{\mathrm e}
+\DeclareMathOperator{\erf}{erf}\DeclareMathOperator{\erfc}{erfc}
+\renewcommand{\labelitemi}{\(\bullet\)}
+\begin{document}
+\newcommand{\Lq}{\log(1/q)}
+\newcommand{\s}{\sin\theta}
+\newcommand{\thh}{\theta}
+\newcommand{\F}{\mathcal F}
+\newcommand{\J}{\mathcal J}
+\newcommand{\co}{\cosh}
+\newcommand{\si}{\sinh}
+{\Huge\bfseries\color{ink}The first common horizon\\[2pt] in two-puncture data\par}
+\medskip
+{\large Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST)}
+\par Equal contributions. Research note for review, 26 December 2026.
+
+\subt{Does the first common horizon always form in a quadratic fold?}
+Take time-symmetric Brill--Lindquist data with bare masses $2$ and $2q$ at coordinate separation $D$. A closed embedded minimal surface surrounding both holes can exist when they are close. Write $D_*(q)$ for the supremum of such separations. At that separation do the outer and inner branches always meet with a square-root separation law, for every $0<q\le1$?
+
+\subt{Partial theorem proposed for review}
+We obtain this fold for all sufficiently small $q$. With $L=\Lq$ we find
+\[
+ \boxed{\log D_*(q)=2qL-\sqrt{2}\,q\sqrt L+o(q\sqrt L).}
+\]
+At the fold the log-radius of the north pole exceeds $\log D_*$ by $(1/\sqrt2+o(1))q\sqrt L$. The north pole faces the smaller hole. No initial radial graph assumption enters the definition of $D_*$.
+
+\begin{center}
+\includegraphics[width=.99\linewidth]{fold.png}
+\end{center}
+The scaled crest comes from the competition between the polar clearance $x$ and a loss $1/(2x)$ in the forcing by the smaller hole. Numerical shooting is illustrative. The proof uses estimates uniform in the clearance.
+
+\page{1 \quad Data and open question}
+In Cartesian coordinates with $e$ the north unit vector use the metric
+\[
+ g=\psi^4\dd X^2,\quad \psi=1+\frac{1}{|X|}+\frac{q}{|X-De|},
+ \qquad X\in\R^3\setminus\{0,De\}.
+\]
+The second fundamental form of the slice in spacetime is zero. The outer null expansion is therefore the outward mean curvature. All positions and bare masses refer to these coordinates, with the large isolated isotropic horizon radius as unit. The distinguished end is $|X|\to\infty$.
+
+A \emph{common surface} is a smooth compact connected embedded minimal surface without boundary with both punctures in its bounded complementary component in $\R^3$. Take the supremum $D_*$ over $D>0$ admitting one. At any such $D$ there is a distinguished outermost common surface enclosing all of them, allowing equality (Section 2).
+
+\subt{Question}
+For every $0<q\le1$, is $D_*$ attained with an ordinary quadratic fold at its outermost common surface $\Sigma_*$? Precisely, in $C^{2,\alpha}$ normal graphs over $\Sigma_*$ ($0<\alpha<1$), are all nearby solutions a single smooth regular curve
+\[
+ f(t)=t\phi+O(t^2),\qquad D(t)=D_*-c t^2+O(t^3),
+ \qquad \phi>0,\quad c>0?
+\]
+We use any fixed smooth normal coordinates pointing out and allow a reversal of the curve parameter. We ask for the whole local solution set with $D$ variable and $q$ fixed. No axial restriction is imposed. The question does not require a count of remote interior surfaces or a claim about the entire interval below $D_*$.
+
+Numerical common-horizon searches [1] and local bifurcation theory [2,3] motivate this question. The parameter is a separation in a family of initial data. It is not a physical time or a claim about the event horizon. Noninvertibility of the linearized operator alone would allow higher order contact.
+
+\page{2 \quad Selecting a stable sphere}
+At fixed $D,q>0$, cut off the large end by a large sphere of positive outward mean curvature, and the two internal ends by tiny spheres of strictly negative mean curvature pointing away from the punctures. These signs follow from
+\[
+ H_g=\psi^{-2}(H_{\rm flat}+4\partial_n\log\psi),
+\]
+where $n$ is the Euclidean unit normal. They persist farther into each end, so no compact minimal surface reaches those cutoffs by tangency at an extremum of radius. For $D<1$ the unit sphere enclosing both punctures has strictly negative outward curvature, as is also seen from Section 3.
+
+By Andersson--Metzger [4], Definitions 7.1--7.2 and Theorem 7.3, the outer boundary of the union of weakly outer trapped regions is smooth, embedded, minimal and stable. Stability here is the ordinary second variation inequality for all normal tests. A common surface, or a strictly outer trapped sphere enclosing both punctures, puts a connected region containing both inner collars inside this union. Its exterior boundary component facing infinity encloses both. More explicitly, among disjoint closed boundary components some component must separate this region from infinity, by separation in $\R^3$. Take the outermost such component. This gives the distinguished surface above, since interiors of any two common surfaces overlap in the collars. Rotations around the axis preserve the construction and the selected component.
+
+\subt{The meridian}
+A smooth connected embedded rotational surface enclosing both poles has a compact meridian arc with one endpoint on each exterior half-axis. Indeed its circle quotient is a connected compact one-manifold, with boundary exactly the fixed points. There are fixed points on each exterior half-axis by enclosure, hence exactly two. Smoothness gives orthogonal contact with the axis. The arc may initially be allowed to turn back in polar angle.
+
+Below, in order to exclude a separation, it suffices to exclude this stable surface. To exhibit one it suffices to find any common surface. These two uses of existence are different and will be separated throughout.
+\page{3 \quad A cylinder and two scales}
+Write $s=\log |X|$, $\delta=\log D$ and let $\theta$ be polar angle. From now on take $D\ge1$ unless specified. Set
+\[
+ t=2\sin(\theta/2),\quad v=s-\delta,\quad
+ R=\sqrt{t^2+4\sinh^2(v/2)},\quad B=q\ee^{-\delta/2}.
+\]
+The metric becomes $16w^4(\dd s^2+\dd\Omega^2)$, with
+\[
+ w=\cosh(s/2)+\frac B{2R},\qquad
+ 4w_s=2\sinh(s/2)-2B\frac{\sinh v}{R^3}.
+\]
+At a maximum of $s$ on a minimal surface one has $w_s\le0$, and at a minimum $w_s\ge0$, by comparison with a coordinate sphere or the graph equation below. Put $Q=q/(D+1)$. For $s\le-\epsilon$ with $\epsilon>0$ fixed the companion term has magnitude at most $C_\epsilon B\ee^{v/2}\le 2C_\epsilon Q$ since $v\le-\epsilon$. Thus $w_s<0$ there for small $Q$ and the minimum is bounded below by $-o(1)$, allowing negative values. As $Q\to0$, the maximum on a common surface is at most $\delta+o(1)$. Indeed at $s\ge\delta+\epsilon$ the positive term divided by $\cosh(\delta/2)$ has a fixed positive lower bound and the negative term is $O_\epsilon(Q)$.
+
+On any graph part $s=u(\theta)$ the area density up to a constant is $w^4\s\sqrt{1+u'^2}$. Its Euler equation is
+\[
+ P=\frac{w^4\s\,u'}{\sqrt{1+u'^2}},\qquad
+ P'=4w^3 w_s\s\sqrt{1+u'^2}. \tag{1}
+\]
+Write $u(0)=\delta+h$ where $h>0$ by enclosure. We know $h=o(1)$ as $Q\to0$. A crucial further fact for stable surfaces is
+\[
+                     h/Q\longrightarrow\infty. \tag{2}
+\]
+To see why the second scale matters, $|X_{\rm north}-De|/q=D(\ee^h-1)/q$. A bounded ratio in (2) would probe the full Schwarzschild geometry on the scale of the small hole. It would invalidate the weak forcing expansion.
+
+\page{4 \quad Excluding a pole on the small-hole scale}
+Suppose (2) fails along a sequence of selected stable spheres with $Q\to0$. Pass to a subsequence with $D^{-1}$ convergent. Set $Y=(X-De)/q$, $r=|Y|$ and divide $g$ by $q^2$. The conformal factor becomes
+\[
+ \Psi=1+\frac1r+\frac{1/q}{|Y+(D/q)e|}.
+\]
+On compact subsets off zero it converges smoothly to $A+1/r$ with $A=1+\lim D^{-1}$. Throughout the scaled manifolds sectional curvatures are bounded uniformly. For a pole term $m/d$, $m\ge1$, its first and second derivatives are $O((m/d)^2)$ and $O((m/d)^3)$, respectively. Substitution in $\Psi^{-4}(\partial^2\log\Psi+O(|\partial\log\Psi|^2))$ gives the bound in an orthonormal frame.
+
+Rosenberg--Souam--Toubiana [5], Corollary 1.1, gives a uniform bound on the second fundamental forms in the scaled metrics, since these compact surfaces are two-sided, stable and have intrinsic diameter at least $D/q\to\infty$ by the axial endpoints and $\Psi\ge1$. They stay in $r\ge c>0$ by comparison at the minimum with small spheres of negative outward mean curvature, uniformly since $D/q\to\infty$. The assumed bounded north distance converges along a subsequence to $a\ge1/A$, by the same comparison at the minimum in the limiting metric. The south endpoint goes arbitrarily far away.
+
+\subt{Why a noncompact meridian survives}
+Parametrize from the north by flat arclength $\ell$ in $Y$. On each fixed interval the curves stay in a compact annulus, so flat curvature is bounded, including the azimuthal curvature. If $\rho$ is cylindrical radius and $z$ axial height, then $|z'|/\rho$ is bounded there. Hence while $\rho$ is small one has $|\rho'|>1/2$. A limiting arc cannot return to the axis at finite positive length. Otherwise the approaching arcs, once descending to sufficiently small $\rho$, would have to end there within bounded length. Use a curvature bound on a slightly longer interval for this argument.
+
+\page{5 \quad Stability against a static lapse}
+Subsequence convergence in $C^1$ on compact meridian intervals follows by the curvature bound. Away from the axis the ordinary minimal curve equation gives smooth convergence. The axis endpoint is regular as well. Locally it is a graph $z(\rho)$ with $z'(0)=0$. Equation (1) with $u,\theta,\s,w$ replaced by $z,\rho,\rho,\Psi$ has the same regular integral formulation described in Section 6. It gives convergence to the smooth cap. Thus the limiting rotated disk is complete, immersed and stable for compactly supported tests by convergence of the second variation. Possible global self-contacts would not affect this argument.
+
+The limit metric $g_0=(A+1/r)^4\dd Y^2$ has a static lapse
+\[
+ f=\frac{Ar-1}{Ar+1},\qquad \nabla^2_{g_0}f=f\,{\rm Ric}_{g_0},
+ \qquad \Delta_{g_0} f=0.
+\]
+For instance in proper radial distance $b$, the spherical radius $S=r(A+1/r)^2$ satisfies $S_b=f$, $f_b=2A/S^2$. The radial and angular Ricci eigenvalues are $-2S_{bb}/S$ and $(1-S_b^2-SS_{bb})/S^2$, giving both identities. Restriction to the minimal disk yields $\Delta_\Sigma f=-f\,{\rm Ric}_{g_0}(n,n)$. Test stability with $\chi f$ and integrate by parts to get
+\[
+ \int_\Sigma \chi^2 f^2 |\mathrm{II}|^2\le\int_\Sigma f^2|\nabla_\Sigma\chi|^2 .
+\]
+Take $\chi=1$ up to $\ell=M$, linear in $\log\ell$ down to zero at $M^2$. The right side is $O(1/\log M)$ since the Dirichlet integral in two dimensions loses the conformal factor and $\rho\le\ell$. Thus $\mathrm{II}=0$ wherever $f\ne0$. On any open patch where $f=0$ the surface lies in the totally geodesic throat, giving the same conclusion everywhere by continuity.
+
+In the flat metric the disk is then umbilic. Codazzi makes it part of a sphere or plane. A sphere would return to the axis at finite arclength, while a horizontal plane through height $a>0$ has nonzero normal derivative of $A+1/r$ and cannot be minimal. This proves (2).
+\page{6 \quad North cap, without a small separation assumption}
+The regular pole solution of (1) is unique near zero. For clarity, write $u'=p/\sqrt{1-p^2}$ with $p=P/(w^4\s)$. Given a trial slope of modulus at most $1/2$, integrate to obtain $u$ with given pole value, integrate the right side of (1) from zero and form the updated slope. For fixed nonsingular pole data this is a contraction on a sufficiently short interval. The numerator has Lipschitz constant $O(\theta^2)$ and the denominator has size comparable to $\theta$. The iteration also works holomorphically on a sufficiently small complex disk in $\theta$ by radial integration, and in parameters near the given data. Evenness of $u$ and oddness of the slope follow by symmetry. Ordinary continuation applies away from the axis.
+
+Divide $w$ by $\cosh(\delta/2)$ for this section, scaling $P$ accordingly. Then
+\[
+ \widetilde w=\cosh(v/2)+\tanh(\delta/2)\sinh(v/2)+Q/R.
+\]
+On $0\le\theta\le h$ the pole solution satisfies $|v-h|\le C(h^2+Q)=o(h)$ and $|u'|\le C\theta(1+Q/h^2)=o(1)$. Indeed assume $|v-h|\le h/2$, $|u'|\le1/2$, integrate (1) with $|\widetilde w_s|\le C(1+Q/h^2)$ and improve both assumptions by (2).
+
+For $h\le\theta\le b$ with $b>0$ small and fixed, $R\ge c\theta$. Under $|v|\le1$ and $|u'|\le1/2$ we have $|\widetilde w_s|\le C(1+Q/\theta^2)$, giving
+\[
+ |u'|\le C\left(\theta+\frac Q\theta(1+\log(\theta/h))\right),\quad
+ |v-h|\le C\left(\theta^2+Q(1+\log^2(\theta/h))\right).
+\]
+These bounds close by continuity since $Q/h\to0$ and $Q\log^2(1/h)\to0$. A meridian cannot turn before $b$ while its graph slope is bounded.
+
+\page{7 \quad Localization and the south cap}
+If $\delta\ge\epsilon>0$, take $b$ so small that $|v|<\epsilon/2$ in Section 6. The background derivative in $\widetilde w_s$ is then uniformly positive. The companion term contributes in absolute value at most $C Q(1+\log(b/h))$ to the scaled flux through any angle up to $b$. Consequently $u'\ge c_\epsilon\theta$ on $[b/2,b]$ for large sequence indices. On $[0,b/2]$ the total decrease is at most $C Q(1+\log^2(b/h))=o(1)$ by the negative part of the same estimates. This contradicts $\max s\le\delta+o(1)$. Thus
+\[
+ Q\to0\ \Longrightarrow\ \delta\to0,\quad \max |s|\to0.
+\]
+In particular $D_*$ is finite for all $q$ since $D\to\infty$ is impossible. For $q\to0$ and $D\ge1$ we now have $h\gg q$, meaning $q/h\to0$.
+
+\subt{No extra sheets at the south pole}
+For a fixed small angle $b$ the north arc arrives with slope tending to zero. Indeed the estimate in Section 6 gives this first up to an $O(b)$ term. In (1) the unscaled background derivative now tends uniformly to zero, and the integrated companion bound tends to zero. The arc extends with vanishing slope on every fixed interval $[b,\pi-b']$ by continuous dependence about the limiting graph $u=0$.
+
+On a fixed neighborhood of the south pole all conformal derivatives are bounded, the selected surfaces have uniformly bounded flat curvature by [5], Theorem 2.5, and $\rho=\ee^s\s$ is small for sufficiently small fixed $b'$. For this local estimate take three concentric fixed small balls at $-e$ away from the poles. Use the largest as ambient manifold, cut the surface in the middle ball and estimate in the smallest where boundary distance is uniformly positive. As in Section 4, $|z'|/\rho\le C$ in flat arclength. Hence $\rho$ must continue decreasing toward zero, staying in this neighborhood since $s=o(1)$. Polar angle is strictly increasing there by $\rho'<-1/2$ and $|z'|\le C\rho$ near $z=-1$. Thus the whole arc is a graph. This step prevents an otherwise possible turn through a second sheet near the opposite axis.
+
+\page{8 \quad A scalar matching equation}
+Return to unscaled $w$. Shoot (1) from the north to the equator with data $h,\delta,q$. Shoot separately from the south and choose the south height to agree in value at the equator. This second operation is analytic near zero data. At $q=0$, $u=0$, the linearized equation is
+\[
+                 (\s\,G')'=\s\,G . \tag{3}
+\]
+The solution regular at the south with value one there is positive and increases toward the north by integration, so the derivative of equatorial value in south height is nonzero. The implicit function theorem applies with uniformly bounded derivatives locally. A selected horizon as above uses exactly this solution since its south height tends to zero.
+
+Normalize the regular south solution $G$ of (3) by $\lim_{\theta\downarrow0}\s G'=-1$. This is possible as the two local solutions at zero are a regular one with value one, and a logarithmic one obtained by reduction of order (integrate $1/(\s G_{\rm reg}^2)$). Thus $G=-\log\theta+O(1)$ near zero, and its logarithmic coefficient is nonzero by monotonicity and the integrated equation.
+
+For the joined continuous graph set $a=\delta+h$, $m=\pi/2$ and
+\[
+ \F=G(m)(P(m-)-P(m+)),\qquad E=P-\s\,u'.
+\]
+Zeros are precisely smooth matches in the small-slope regime. Integrating on the two arcs gives
+\[
+ \F=a+\int_0^\pi G\,(4w^3w_s\sqrt{1+u'^2}-u)\s\,\dd\theta
+       +\int_0^\pi G'E\,\dd\theta . \tag{4}
+\]
+Indeed differentiate $GP-\s G'u$ on the separate open arcs. Its endpoint values are $a$ at the north and $0$ at the south. This identity avoids extracting a small mismatch by subtracting two large changes in height.
+\page{9 \quad Uniform shooting bounds}
+Here and below $q\to0$ is real, $H=|h|\to0$, $q/H\to0$, and $|\delta|\to0$. We allow complex $h,\delta$ with $|\arg h|\le\pi/6$, taking the square roots continuous from positive real data. Put
+\[
+ T=|\delta|+H+qL,\qquad \eta=q/H.
+\]
+The joined shot exists and depends holomorphically on $h,\delta$ in the interior. On $0\le\theta\le m$,
+\[
+ |u|\le CT,\quad |u'|\le C\left(T\theta+\frac{q\theta}{(H+\theta)^2}\right),
+ \quad |v-h|\le C(T\theta^2+q\log(1+\theta/H)). \tag{5}
+\]
+On the south cap $|u|+|u'|\le CT$ by Section 8.
+
+\subt{Continuation argument}
+Bootstrap the slope estimate with a large fixed factor $M$ in place of $C$. Near zero it starts by (1), since $|w_s|\le C(T+q/H^2)$ at the pole. Integrating gives the last estimate with factor $M$. Hence $|v-h|=o(H+\theta)$ uniformly and $|u'|=o(1)$. In particular $|R|\asymp H+\theta$ with $R^2$ in the right half-plane, and $w=1+o(1)$. The integral of the absolute companion forcing in (1) up to $y\le m$ is at most
+\[
+ Cq\int_0^y \frac{\theta(H+M T\theta^2+M q\log(1+\theta/H))}{(H+\theta)^3}\dd\theta
+ \le C' q\frac{y^2}{(H+y)^2}.
+\]
+For $y\le H$ bound the numerator in parentheses by $2H$. Otherwise the three integrals after removing $Cq$ are $O(1)$, $O(MT)$ and $O(M\eta)$ by scaling. Constants after improvement are independent of $M$. Now (1) gives $|u'(y)|\le C(y\sup_{[0,y]}|u|+qy/(H+y)^2)$. Integrate and use Gronwall to obtain $|u|\le CT$, since $q\log(1+m/H)=O(qL)$. This improves the slope bound and proves continuation. Analytic dependence follows from Section 6 and regular continuation.
+
+\page{10 \quad Isolating the companion term}
+Write
+\[
+ I=\int_0^m G\,\ee^{-\delta/2}w^3\sqrt{1+u'^2}\,
+             \frac{\sinh v}{R^3}\s\,\dd\theta .
+\]
+Equation (4) gives
+\[
+               \F=a-2q I+O(T^3+q),\qquad |I|\le C L . \tag{6}
+\]
+Here are the error bounds. On the north put $p=q/(H+\theta)$, so $|u'|\le C(T\theta+p)$ and $|w-1|\le C(T^2+p)$. The background part in the first integral in (4), after removing $G\s$, is $O(T^3+Tp)$. Its integral is $O(T^3+q)$ since $G$ is integrable even without the sine factor. In the last integral $|G'\s|\le C$ and the remaining factor is $O((T^2+p)(T+p))$. Use $\int p\le CqL$, $\int p^2\le Cq\eta$ and $TqL\le T^3+O(q)$, the latter by Young's inequality and $(qL)^{3/2}=o(q)$. On the south all errors, including the companion, integrate to $O(T^3+q)$. Finally, the bound on $I$ follows by Section 9 with the logarithmic weight (for $\theta<H$, integrate $\theta|\log\theta|$ directly).
+
+Every selected surface therefore satisfies $a=O(qL)$ by absorbing $O(T^3)$ in (6), since for these real data $a=T-qL$. Henceforth assume $T=O(qL)$, including for trial shots. Then $\eta\gtrsim1/L$, $T=o(\eta)$ and $H=o(\eta)$. These relations allow us to calculate the first change of the companion term without solving the full second-order cap equation.
+
+\subt{A weighted mass}
+Define
+\[
+ M_q=\int_0^m \ee^{-\delta/2}w^3\sqrt{1+u'^2}
+             \frac{\sinh v}{R^3}\s\,\dd\theta .
+\]
+Then $I=M_q\log(1/H)+O(1)$. Indeed $G-\log(1/H)=O(1+|\log(t/H)|)$ on the north. After $x=t/H$, (5) bounds the absolute density of $M_q$ by
+\[
+ C\frac{x(1+\eta\log(1+x))}{(1+x)^3}+C T H.
+\]
+The constant term contributes $O(TL)$ after weighting, and the first term has uniformly bounded logarithmic moment.
+
+\page{11 \quad First change of the cap mass}
+Put $X=\sqrt2/H$, $\zeta=h/H$ and $k_\zeta(x)=x\zeta/(x^2+\zeta^2)^{3/2}$. This density integrates to one on the positive half-line. If $K_q$ denotes the actual density of $M_q$ in $x=t/H$ on $[0,X]$, then
+\[
+ |K_q-k_\zeta|\le C\left[
+ (\eta+T)\frac{x(1+\log(1+x))}{(1+x)^3}+TH\right]. \tag{7}
+\]
+To verify this use $\s\dd\theta=t\dd t$. The factors $\ee^{-\delta/2}w^3\sqrt{1+u'^2}$ differ from one by $O(T+\eta)$. In $\sinh v/R^3$ replacing $\sinh v$ by $v$ and $4\sinh^2(v/2)$ by $v^2$ costs a relative $O(T^2)$ in magnitude bounds. The derivative of $xz/(x^2+z^2)^{3/2}$ from $z=\zeta$ to $v/H$ is bounded by $Cx/(1+x)^3$, by Section 9. The change in $z$ is bounded by $C(\eta\log(1+x)+THx^2)$. This proves (7). The omitted tail of $k_\zeta$ is $O(H)$. Thus $M_q=1+O(\eta)$ for complex parameters as well.
+
+\subt{The real inner profile}
+For positive real $h=H$ and real $\delta$, on each bounded $x$ interval one has
+\[
+ (u-a)/q\to V(x)=-2\log\frac{1+\sqrt{1+x^2}}{2}.
+\]
+In fact (1) gives $P/q\to -2\int_0^x k_1(z)\dd z=-2(1-1/\sqrt{1+x^2})$ by (7), with background $O(TH^2/q)=o(1)$. Divide by $x$ and integrate using (1) and $\theta=2\arcsin(Hx/2)$. The integrand stays bounded by $Cx$ near zero by (5). This gives the displayed $V$. In particular flattening $u$ inside the companion term would miss a contribution at the order of interest.
+\page{12 \quad Sign and coefficient}
+For real parameters let $r_x=\sqrt{1+x^2}$. At fixed $x$, $w=1+\eta/(2r_x)+o(\eta)$, $\sqrt{1+u'^2}=1+o(\eta)$ and $v/H=1+\eta V(x)+o(\eta)$. Consequently
+\[
+ \frac{K_q-k_1}{\eta}\ \longrightarrow\
+ \frac{3x}{2r_x^4}+\frac{x(x^2-2)}{r_x^5}V(x).
+\]
+Pass to the integral using (7). The constant term on the right of (7) divided by $\eta$ has integral $O(T/\eta)=o(1)$, and the omitted reference tail divided by $\eta$ is $O(H/\eta)=o(1)$. The two integrals are
+\[
+ \frac34,\qquad \int_0^\infty V'(x)\frac{x^2}{r_x^3}\dd x
+ =-2\int_0^\infty x(r_x^{-3}-r_x^{-4})\dd x=-1.
+\]
+The second follows by integration by parts with vanishing endpoint terms. We obtain $M_q=1-\eta/4+o(\eta)$. In particular the net sign would reverse if only the conformal prefactor were retained.
+
+\subt{The crest variables}
+Write
+\[
+ h=q\sqrt L\,x,\qquad \delta=2qL+q\sqrt L\,y,\qquad
+ F_q(x,y)=\frac{\F}{q\sqrt L}.
+\]
+For real $x>0$ and bounded real $y$, (6) and Section 10 give on compact sets
+\[
+                 F_q(x,y)\to x+y+\frac1{2x}. \tag{8}
+\]
+The same holds with all derivatives on compact real subsets. Indeed on a complex neighborhood of any such compact rectangle, $M_q=1+O(\eta)$ and $\log(1/H)=L+O(\log L)$ give a uniform bound for the holomorphic $F_q$. Every subsequential normal-family limit agrees with (8) on the real rectangle, hence throughout a smaller polydisk by the identity theorem in one variable twice. Cauchy's formula gives the asserted derivative convergence.
+
+\page{13 \quad The global supremum for small ratios}
+The limiting zero set is $y=Y(x)=-x-1/(2x)$ with unique maximum $-\sqrt2$ at $x_0=1/\sqrt2$ and $Y''=-1/x^3$. On any compact positive $x$ interval around $x_0$ the shot has a smooth zero graph $y=Y_q(x)$ converging in $C^2$ to $Y$. This follows by (8), since $\partial_yF_q\to1$ on rectangles containing the limiting graph in their interior. The matched radial graphs are embedded and enclose both holes since $h>0$.
+
+\subt{Why no missed branch can appear farther out}
+Fix $C_0>\sqrt2$, and consider any separations admitting common surfaces with $y\ge-C_0$. For small $q$ these have $D\ge1$. Choose their distinguished stable surfaces. By Sections 3--10 they enter the real estimates with $q/h\to0$, $h\le C qL$. For these shots,
+\[
+ 2qL-\delta
+ = h+2q\log(h/q)+\left(\tfrac12+o(1)\right)\frac{q^2 L}{h}+O(q).
+\]
+Indeed $\log(1/h)=L+O(\log L)$ and the error $T^3$ is $o(q)$. The first and third terms are positive and the logarithm is eventually positive. Hence $x=h/(q\sqrt L)$ lies in a fixed compact subinterval of $(0,\infty)$, and $y$ is bounded above as well. This argument is sequential, so the compact interval can be chosen uniformly for all such selected surfaces at sufficiently small $q$.
+
+Choose a larger interval containing this one and $x_0$ in its interior. On a sufficiently tall fixed rectangle the zero graph $Y_q$ is unique and strictly concave, with interior maximum at $x_q\to x_0$. Its peak exceeds $-C_0$ and supplies a common surface. No larger $D$ can work by the preceding selection argument. Moreover the peak surface itself is the distinguished one by uniqueness at that height. This proves attainment and both asymptotic claims on the first page.
+
+\page{14 \quad A fold without symmetry restrictions}
+At the peak the family of matched graphs gives a curve of minimal surfaces with $\delta'(x_q)=0$, $\delta''(x_q)=q\sqrt L\,Y_q''(x_q)<0$. Its normal velocity is nonzero at the north pole since the log-radius derivative there is $q\sqrt L$. Thus it is a nontrivial Jacobi field on a connected stable surface. The Jacobi operator is self-adjoint in its natural area measure, and stability places zero at its lowest eigenvalue in the second variation sign convention. Simplicity and strict positivity of the principal eigenfunction show that the kernel is one-dimensional and the velocity points outward everywhere.
+
+\subt{Excluding other local directions}
+In fixed normal graphs let $\mathcal H(f,\delta)$ be the mean curvature map into $C^{0,\alpha}$. The linearized graph operator has range of codimension one by elliptic Fredholm theory. Its range does not contain $\partial_\delta\mathcal H$. Otherwise there is a first-order solution with parameter derivative one. Average the graph variation over axial rotations to get an invariant first-order solution. Because the peak is a smooth radial graph, it can equivalently be varied in radial coordinates, changing the variation by a nowhere zero normal conversion factor. Tangential reparametrization contributes zero at a solution.
+
+Every regular invariant first-order solution on the north is the derivative of the shot for some variation $h'$ and $\delta'=1$ by the linearized pole integral equation and uniqueness. On the south the equatorial value uniquely determines the regular first-order solution by Section 8. Matching derivatives at the equator therefore requires $\F_h h'+\F_\delta=0$. But $\F_h=0$ and $\F_\delta=\partial_yF_q\ne0$ there. This contradiction proves transversality.
+
+The full differential in graph and separation is now surjective with a one-dimensional kernel. The implicit function theorem yields a single smooth local curve, exhausted by the shot since its tangent is nonzero. Exponentiating $\delta$ preserves the strictly negative second derivative at a stationary point. This proves the claimed fold for sufficiently small $q$. No quantitative cutoff in $q$ is established.
+\page{15 \quad Independent checks and limitations}
+For the numerical illustration put $x=h/(q\sqrt L)$ and $y=(\delta-2qL)/(q\sqrt L)$. The plotted points solve the original nonlinear equation with two unknowns $y$ and $b=u(\pi)/q$ by matching heights and fluxes at the equator. At $x=1/\sqrt2$ the direct estimates are
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$L$ & $y$ & $b$ & $y+\sqrt2$\\ \midrule
+16 & $-1.997424$ & 0.365093 & $-0.583210$\\
+64 & $-1.949099$ & 0.391212 & $-0.534885$\\
+256 & $-1.786234$ & 0.402144 & $-0.372020$\\
+512 & $-1.711779$ & 0.405105 & $-0.297565$\\ \bottomrule
+\end{tabular}
+\end{center}
+The convergence is slow. These evaluations are at a fixed scaled clearance, not at numerically optimized separations. A second integrator uses the inclination $\beta$ from each pole in the local angular variable $\gamma=\theta$ or $\pi-\theta$. Its equations are
+\[
+ u_\gamma=\tan\beta,\qquad \beta_\gamma=4w_s/w-(\cot\gamma+4w_\gamma/w)\tan\beta,
+\]
+where the partial derivative of $w$ holds $s$ fixed. The two methods agree at the sampled matched parameters to the tolerance specified in the accompanying tests. The pole cutoffs and integration errors are not rigorously enclosed.
+
+The symbolic checks concern identities in the blowup, the projected equation and the cap mass. They do not replace the compactness, selection or uniform estimates. No finite grid could rule out an exceptional mass ratio. A positive answer still needs control of the first common surface and of degeneracy as the two masses become comparable. A counterexample would have to locate the actual onset, not a secondary fold on an interior branch.
+
+\subt{Interpretation}
+At a quadratic fold, the normal separation between the two local solutions varies to first order as $\sqrt{D_*-D}$. The dependence on the relative mass in Section 13 is a different limit. Neither result identifies the threshold with contact between individual horizons.
+
+\page{16 \quad Sources and scope}
+\begin{enumerate}
+\item D. Pook-Kolb, O. Birnholtz, B. Krishnan and E. Schnetter, \emph{The existence and stability of marginally trapped surfaces}, \href{https://arxiv.org/abs/1811.10405v1}{arXiv:1811.10405v1}. The Brill--Lindquist study and Fig.~8 give numerical branch information for several mass ratios. The paper uses a different scale.
+
+\item I. Booth, G. Cox and C. M. Okpala, \emph{Black hole evolutions: Lessons from bifurcation theory}, \href{https://arxiv.org/abs/2605.30458v2}{arXiv:2605.30458v2}. Background on local bifurcations and the distinction between linear degeneracy and the nonlinear conditions for a fold.
+
+\item Y.-C. Xie and V. Prasad, \emph{Universal Structure of Horizon Formation in Generic Binary Black Hole Mergers}, \href{https://arxiv.org/abs/2609.11819v2}{arXiv:2609.11819v2}. See Eq.~(84) and its hypotheses. Generic time evolution with the indicated nonvanishing coefficients differs from the universal quantifier over a specified family of initial data.
+
+\item L. Andersson and J. Metzger, \emph{The area of horizons and the trapped region}, \href{https://arxiv.org/abs/0708.4252v3}{arXiv:0708.4252v3}, Definitions 7.1--7.2 and Theorem 7.3. Applied in Section 2 with zero extrinsic curvature and strict inner and outer barriers.
+
+\item H. Rosenberg, R. Souam and E. Toubiana, \emph{General curvature estimates for stable H-surfaces in 3-manifolds and applications}, \href{https://arxiv.org/abs/0902.3572v2}{arXiv:0902.3572v2}, Corollary 1.1 and Theorem 2.5. Used in Sections 4 and 7.
+
+\item H.-K. Hui and L.-M. Lin, \emph{Revisiting the apparent horizon finding problem with multigrid methods}, \href{https://arxiv.org/abs/2404.16511v2}{arXiv:2404.16511v2}, Section 3.2.1. Example finite-ratio benchmark searches for equal and unequal masses.
+\end{enumerate}
+
+Our question is the all-ratio assertion of Section 1. The small-ratio result and its proof are submitted for independent scrutiny. The references give related work and the geometric inputs identified above. We did not locate a proof or disproof covering every mass ratio.
+\end{document}
